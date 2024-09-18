@@ -1,4 +1,4 @@
-Welcome to the Pontidevs wiki!
+Bienvenidos a la wiki de nuestro proyecto EmprendeNow!!
 
 [Nosotros.pdf](https://github.com/user-attachments/files/17049545/Nosotros.pdf)
 
