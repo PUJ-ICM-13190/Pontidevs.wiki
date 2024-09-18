@@ -1,6 +1,6 @@
 Bienvenidos a la wiki de nuestro proyecto EmprendeNow!!
 
-[Nosotros.pdf](https://github.com/user-attachments/files/17049545/Nosotros.pdf)
+Aquí podrán encontrar información sobre nuestro equipo de trabajo [Nosotros.pdf](https://github.com/user-attachments/files/17049545/Nosotros.pdf)
 
 [PontiDevs.pdf](https://github.com/user-attachments/files/17049548/PontiDevs.pdf)
 
